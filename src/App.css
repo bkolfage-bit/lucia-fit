@@ -704,6 +704,13 @@ button {
   aspect-ratio: 4 / 3;
 }
 
+/* The leg-machine photo's subjects sit high in the frame (coach's head near
+   the top), so anchor the parallax crop to the top instead of centering it —
+   otherwise the 118% cover layer cuts her head off. */
+.photo-two .photo-window > img {
+  object-position: 50% 15%;
+}
+
 .photo-window > img {
   position: absolute;
   inset: -9% 0;
