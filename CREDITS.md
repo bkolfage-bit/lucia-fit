@@ -3,8 +3,8 @@
 All active photography was supplied by the user:
 
 - `lucia-nuzzi.webp`: Lucia's portrait, used in the hero and Meet Lucia section.
-- `lucia-assisted-knee-stretch.webp`: Lucia assisting a client with a knee stretch, used in Coaching.
-- `lucia-assisted-shoulder-stretch.webp`: Lucia assisting a client with a shoulder stretch, used in Coaching.
+- `lucia-coaching-dumbbell-session.webp`: Lucia coaching a client through a dumbbell bench press, used in Coaching.
+- `lucia-coaching-machine-session.webp`: Lucia guiding a client through a leg machine exercise, used in Coaching.
 - `lucia-dumbbell-training.webp`: Lucia performing dumbbell training, used in The Method.
 - `og-social-card.jpg`: Fit by Lucia branded card, used as the Open Graph and Twitter social-sharing image (1200×630).
 

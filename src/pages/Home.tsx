@@ -282,7 +282,7 @@ export default function Home() {
           </div>
           <div className="program-composition">
             <figure className="floating-photo photo-one">
-              <div className="photo-window"><img className="parallax-image" src="/images/lucia-assisted-knee-stretch.webp" alt="Lucia guiding a client through an assisted knee stretch" loading="lazy" /><img className="parallax-image image-color" src="/images/lucia-assisted-knee-stretch.webp" alt="" loading="lazy" /></div>
+              <div className="photo-window"><img className="parallax-image" src="/images/lucia-coaching-dumbbell-session.webp" alt="Lucia coaching a client through a dumbbell bench press" loading="lazy" /><img className="parallax-image image-color" src="/images/lucia-coaching-dumbbell-session.webp" alt="" loading="lazy" /></div>
               <figcaption>Personal guidance. Purposeful movement.</figcaption>
             </figure>
             <div className="program-list">
@@ -295,8 +295,8 @@ export default function Home() {
               ))}
             </div>
             <figure className="floating-photo photo-two">
-              <div className="photo-window"><img className="parallax-image" src="/images/lucia-assisted-shoulder-stretch.webp" alt="Lucia guiding a client through an assisted shoulder stretch" loading="lazy" /><img className="parallax-image image-color" src="/images/lucia-assisted-shoulder-stretch.webp" alt="" loading="lazy" /></div>
-              <figcaption>Mobility, with hands-on coaching.</figcaption>
+              <div className="photo-window"><img className="parallax-image" src="/images/lucia-coaching-machine-session.webp" alt="Lucia guiding a client through a leg machine exercise" loading="lazy" /><img className="parallax-image image-color" src="/images/lucia-coaching-machine-session.webp" alt="" loading="lazy" /></div>
+              <figcaption>Strength, coached one-on-one.</figcaption>
             </figure>
           </div>
         </section>
