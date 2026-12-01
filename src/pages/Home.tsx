@@ -295,8 +295,8 @@ export default function Home() {
               ))}
             </div>
             <figure className="floating-photo photo-two">
-              <div className="photo-window"><img className="parallax-image" src="/images/lucia-coaching-machine-session.webp" alt="Lucia guiding a client through a leg machine exercise" loading="lazy" /><img className="parallax-image image-color" src="/images/lucia-coaching-machine-session.webp" alt="" loading="lazy" /></div>
-              <figcaption>Strength, coached one-on-one.</figcaption>
+              <div className="photo-window"><img className="parallax-image" src="/images/lucia-strength-row-session.webp" alt="Client performing a dumbbell row on a bench" loading="lazy" /><img className="parallax-image image-color" src="/images/lucia-strength-row-session.webp" alt="" loading="lazy" /></div>
+              <figcaption>Strength, built rep by rep.</figcaption>
             </figure>
           </div>
         </section>
