@@ -704,9 +704,9 @@ button {
   aspect-ratio: 4 / 3;
 }
 
-/* The row photo's subject sits high in the frame (face near the top), so
-   anchor the parallax crop to the top instead of centering it — otherwise
-   the 118% cover layer cuts the head off. */
+/* The leg-machine photo's subjects sit high in the frame (faces near the
+   top), so anchor the parallax crop to the top instead of centering it —
+   otherwise the 118% cover layer cuts the heads off. */
 .photo-two .photo-window > img {
   object-position: 50% 15%;
 }
