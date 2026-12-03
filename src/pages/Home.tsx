@@ -328,7 +328,7 @@ export default function Home() {
               </article>
             ))}
             <figure className="method-photo">
-              <div className="photo-window"><img className="parallax-image" src="/images/lucia-dumbbell-training.webp" alt="Client performing a dumbbell row on a bench during a coached training session" loading="lazy" /><img className="parallax-image image-color" src="/images/lucia-dumbbell-training.webp" alt="" loading="lazy" /></div>
+              <div className="photo-window"><img className="parallax-image" src="/images/lucia-dumbbell-row-session.webp" alt="Client performing a dumbbell row on a bench during a coached training session" loading="lazy" /><img className="parallax-image image-color" src="/images/lucia-dumbbell-row-session.webp" alt="" loading="lazy" /></div>
               <figcaption>Coaching you can feel. Strength you can own.</figcaption>
             </figure>
           </div>
